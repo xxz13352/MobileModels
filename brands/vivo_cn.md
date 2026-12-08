@@ -449,6 +449,14 @@
 
 `V2620A`: vivo S60t
 
+**vivo S70 (`PD2637`):**
+
+`V2637A`: vivo S70
+
+**vivo S70 旗舰版 (`PD2626`):**
+
+`V2626A`: vivo S70 旗舰版
+
 ## vivo Y 系列
 
 **vivo Y3 (`PD1901`):**
@@ -1301,17 +1309,17 @@
 
 `V2536A`: iQOO Z11 Turbo
 
-**iQOO Z11 (`PD2551`):**
+**iQOO Z11 / iQOO Z11 活力版 (`PD2551`):**
 
-`V2551A`: iQOO Z11
+`V2551A`: iQOO Z11 / iQOO Z11 活力版
 
 **iQOO Z11x (`PD2532`):**
 
 `V2532A`: iQOO Z11x
 
-**iQOO Z11i (`PD2559`):**
+**iQOO Z11i / iQOO Z11i m 版 (`PD2559`):**
 
-`V2559UA`: iQOO Z11i
+`V2559UA`: iQOO Z11i / iQOO Z11i m 版
 
 **iQOO Z11S (`PD2603`):**
 
