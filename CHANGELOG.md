@@ -1,4 +1,8 @@
 # 更新日志
+### 2026-12-11
+- `xiaomi-wear` 新增 Xiaomi Watch 6、Xiaomi AI Glasses Pro。
+### 2026-12-10
+- `xiaomi` 新增 Xiaomi 18。
 ### 2026-12-09
 - `vivo_cn` 新增 vivo S70 系列。
 ### 2026-12-08
